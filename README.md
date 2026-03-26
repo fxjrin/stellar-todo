@@ -258,7 +258,7 @@ stellar contract invoke \
 ## Project Structure
 
 ```
-contracts/notes/
+contracts/todo/
 ├── src/
 │   ├── lib.rs          # Main contract code
 │   └── test.rs         # Contract tests
@@ -317,7 +317,7 @@ contracts/notes/
 
 Run contract tests:
 ```bash
-cd contracts/notes
+cd contracts/todo
 cargo test
 ```
 
